@@ -1,0 +1,10 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.2
+Flask-Migrate==4.0.4
+psycopg2-binary==2.9.7
+python-dotenv==1.0.0
+Werkzeug==2.3.7
+plotly==5.16.1  # For charts
+pandas==2.0.3   # For data manipulation
+APScheduler==3.10.4  # For scheduling tasks like deadline checks
